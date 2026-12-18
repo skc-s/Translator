@@ -8,9 +8,14 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="Simple translator for 36 languages, with voice input and text-to-speech.">
+<meta name="description" content="36言語に対応した無料の翻訳ツール。音声入力と読み上げつき、登録不要でブラウザですぐ使えます。Simple translator for 36 languages, with voice input and text-to-speech.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="翻訳 無料｜36言語対応・音声入力と読み上げ">
+<meta property="og:description" content="36言語に対応した無料の翻訳ツール。音声入力と読み上げつき、登録不要ですぐ使えます。">
+<meta property="og:url" content="https://skc-s.github.io/Translator/">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="icons/icon-192.png">
-<title>多機能翻訳機</title>
+<title>翻訳 無料｜36言語対応・音声入力と読み上げ</title>
 <style>
   :root{
     --bg:#eef3f6; --card:#ffffff; --ink:#14212b; --muted:#5b6b78; --line:#d7e0e7;
@@ -125,6 +130,7 @@
 </head>
 <body>
 <div class="wrap">
+  <div style="margin-bottom:8px"><a href="https://skc-s.github.io/Free-App-Store/" style="font-size:13px;font-weight:bold;color:#2563eb;text-decoration:none">🏠 Free App Store</a></div>
   <div class="topbar">
     <label for="uiLang">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
@@ -570,5 +576,6 @@ setupMic();
 updateCounts();
 if("speechSynthesis" in window) speechSynthesis.getVoices();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6c8162f326f24eda98be4ffb43134be2"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
